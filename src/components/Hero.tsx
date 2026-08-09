@@ -48,10 +48,12 @@ export default function Hero() {
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
-                href="#contact"
+                href="https://wa.me/923208661212"
+                target="_blank"
+                rel="noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-transparent border border-white text-white hover:border-brand-gold hover:text-brand-gold transition-all duration-300 text-sm font-bold uppercase tracking-widest rounded-sm"
               >
-                Contact Us
+                WhatsApp Us
               </a>
             </div>
           </motion.div>

@@ -23,7 +23,7 @@ export default function Residential() {
             className="order-2 lg:order-1 relative h-[500px]"
           >
             <img 
-              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+              src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
               alt="Premium Residential Property"
               className="w-full h-full object-cover rounded-sm shadow-2xl"
             />

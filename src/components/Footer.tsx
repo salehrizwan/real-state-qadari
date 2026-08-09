@@ -72,6 +72,11 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
+              <li>
+                <a href="/admin" className="text-brand-gray/60 hover:text-brand-gold transition-colors text-sm font-light">
+                  Admin Dashboard
+                </a>
+              </li>
             </ul>
           </div>
 

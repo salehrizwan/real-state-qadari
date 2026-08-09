@@ -96,18 +96,24 @@ export default function FeaturedProperties() {
                 </div>
 
                 {/* Actions */}
-                <div className="flex justify-between items-center">
-                  <button className="text-brand-charcoal text-sm font-semibold uppercase tracking-wider group-hover:text-brand-gold transition-colors flex items-center gap-2">
-                    View Details <ArrowRight className="w-4 h-4" />
+                <div className="flex flex-col gap-3">
+                  <div className="flex justify-between items-center">
+                    <button className="text-brand-charcoal text-sm font-semibold uppercase tracking-wider group-hover:text-brand-gold transition-colors flex items-center gap-2">
+                      Request Info <ArrowRight className="w-4 h-4" />
+                    </button>
+                    <a 
+                      href={`https://wa.me/923208661212?text=Hello Qadri Real Estate, I'm interested in the property: ${property.title} located at ${property.location}. Please contact me.`}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-xs font-bold uppercase tracking-widest bg-gray-50 text-brand-gold border border-brand-gold py-2 px-4 rounded-sm hover:bg-brand-gold hover:text-brand-black transition-all"
+                    >
+                      WhatsApp
+                    </a>
+                  </div>
+                  <button className="w-full text-xs font-bold uppercase tracking-widest bg-brand-charcoal text-brand-gold py-2.5 px-4 rounded-sm hover:bg-black transition-all flex justify-center items-center gap-2">
+                    <span className="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
+                    Ask AI About This Property
                   </button>
-                  <a 
-                    href="https://wa.me/923208661212"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-xs font-bold uppercase tracking-widest bg-gray-50 text-brand-gold border border-brand-gold py-2 px-4 rounded-sm hover:bg-brand-gold hover:text-brand-black transition-all"
-                  >
-                    WhatsApp
-                  </a>
                 </div>
               </div>
             </motion.div>

@@ -25,7 +25,7 @@ export default function AreasWeServe() {
             className="group relative h-80 overflow-hidden rounded-sm"
           >
             <img 
-              src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=1000&q=80" 
+              src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1000&q=80" 
               alt="Lahore, Pakistan"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
@@ -49,7 +49,7 @@ export default function AreasWeServe() {
             className="group relative h-80 overflow-hidden rounded-sm"
           >
             <img 
-              src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=80" 
+              src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=1000&q=80" 
               alt="Islamabad, Pakistan"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
             />

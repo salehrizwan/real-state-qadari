@@ -1,31 +1,15 @@
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import PropertySearch from './components/PropertySearch';
-import FeaturedProperties from './components/FeaturedProperties';
-import Commercial from './components/Commercial';
-import Residential from './components/Residential';
-import WhyChooseUs from './components/WhyChooseUs';
-import Services from './components/Services';
-import About from './components/About';
-import AreasWeServe from './components/AreasWeServe';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import MainApp from "./MainApp";
+import AdminDashboard from "./components/AdminDashboard";
+import AiAssistant from "./components/AiAssistant";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-white">
-      <Navbar />
-      <Hero />
-      <PropertySearch />
-      <FeaturedProperties />
-      <Commercial />
-      <Residential />
-      <WhyChooseUs />
-      <Services />
-      <About />
-      <AreasWeServe />
-      <Contact />
-      <Footer />
-    </div>
+    <Router>
+      <Routes>
+        <Route path="/" element={<><MainApp /><AiAssistant /></>} />
+        <Route path="/admin" element={<AdminDashboard />} />
+      </Routes>
+    </Router>
   );
 }
