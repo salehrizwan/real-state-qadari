@@ -1,0 +1,6 @@
+{
+  "name": "Qadri Real Estate",
+  "description": "Premium commercial and residential real estate services in Lahore and Islamabad, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
